@@ -11,7 +11,7 @@ export function Home () {
         >
             <RevealOnScroll>
                     <div className="text-center z-10 px-4">
-                        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-red-500 to-blue-500 bg-clip-text text-transparent  leading-right  ">Placeholder text</h1>
+                        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-linear-to-r from-red-500 to-blue-500 bg-clip-text text-transparent  leading-right  ">Placeholder text</h1>
                     </div>
 
                     <p className="text-gray-400 text-lg mb-8 wax-w-lg mx-auto">

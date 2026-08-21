@@ -24,7 +24,7 @@ export default function ProjectGridElement ({project}: ProjectGridElementProps) 
                 </div>
 
                 <div className="flex flex-col justify-between items-start">
-                    {project.links.map((link, index) => (
+                    {project.links.map((link, _) => (
                         <a href={link.link} className="text-blue hover:text-blue-300 transition-colors"> {link.displayText}</a>
                     ))}
                 </div>

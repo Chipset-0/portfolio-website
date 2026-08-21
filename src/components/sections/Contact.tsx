@@ -1,4 +1,4 @@
-import { useState, type ChangeEvent, type SubmitEvent } from "react";
+import { useState, type SubmitEvent } from "react";
 import { RevealOnScroll } from "../RevealOnScroll";
 import emailjs from 'emailjs-com'
 const SERVICE_ID = import.meta.env.VITE_EMAIL_JS_SERVICE_ID

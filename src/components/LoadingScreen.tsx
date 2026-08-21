@@ -1,4 +1,3 @@
-import { loremIpsum } from "lorem-ipsum"
 import { useEffect, useState } from "react"
 
 interface LoadingScreenProps {

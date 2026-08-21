@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactElement } from "react";
+import { useEffect, useRef } from "react";
 
 
 export function RevealOnScroll ({children} : React.PropsWithChildren) {

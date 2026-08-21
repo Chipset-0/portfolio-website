@@ -8,6 +8,7 @@ export default defineConfig({
   build: {
     sourcemap: true, // for production builds; dev server has this on by default
   },
+  base: "portfolio-website",
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
